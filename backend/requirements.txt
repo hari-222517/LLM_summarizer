@@ -1,0 +1,7 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+groq
+google-generativeai
+python-multipart
+pypdf
